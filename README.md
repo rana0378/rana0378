@@ -55,7 +55,7 @@ Git • GitHub • Jupyter Notebook
 **B.Tech — Computer Science and Engineering**  
 SRM Institute of Science and Technology (SRMIST)
 
-**CGPA: 8.2/10**
+**CGPA: 8.16/10**
 
 ---
 
