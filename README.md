@@ -33,49 +33,57 @@ data processing architectures.
 
 ### Road Accident Severity Prediction
 
-A deep learning project focused on predicting road
-accident severity using road, weather, temporal and
-vehicle-related features.
+An embedding-based PyTorch neural network
+for imbalanced multiclass classification
+using 60,000 synthetic accident records.
 
-- PyTorch-based classification
-- Class imbalance handling using focal loss
-- Comparison with classical machine learning models
-- Model performance evaluation
+- Categorical feature embeddings
+- Class-weighted focal loss
+- Validation-based decision tuning
+- Classical machine learning baselines
+- Model evaluation and feature importance
 
-**Technologies:** Python, PyTorch, Pandas, Scikit-learn
-
-[View Repository](https://github.com/rana0378/road-accident-severity-prediction)
+Technologies: Python, PyTorch, Scikit-learn
 
 ### SMS Spam Detection
 
-An NLP-based classification project that identifies
-spam messages through text preprocessing, TF-IDF
-feature extraction and machine learning algorithms.
+An NLP-based text classification project
+using TF-IDF and traditional machine learning.
 
-- Text normalisation and tokenisation
-- Stop-word removal and stemming
-- Multiple classification algorithms
-- Accuracy, precision, recall and F1-score evaluation
+- Text preprocessing and Porter stemming
+- Multinomial Naive Bayes
+- K-Nearest Neighbors
+- Decision Tree classification
+- Precision, recall and F1-score evaluation
 
-**Technologies:** Python, NLTK, Scikit-learn, Pandas
-
-[View Repository](https://github.com/rana0378/sms-spam-detection)
+Technologies: Python, NLTK, Scikit-learn
 
 ### Healthcare Data Engineering Pipeline
 
-An end-to-end healthcare data processing pipeline
-implemented using the medallion architecture.
+A Databricks healthcare data processing
+project implementing Medallion Architecture.
 
 - Bronze, Silver and Gold data layers
-- Incremental data ingestion using Auto Loader
-- Data quality and schema enforcement
-- SCD Type 2 implementation
-- Healthcare KPI generation
+- Incremental ingestion using Auto Loader
+- Data cleansing and integration
+- SCD Type 2-style historical tracking
+- Synthetic healthcare KPI analytics
 
-**Technologies:** Databricks, PySpark, Delta Lake,
-SQL, Unity Catalog, Delta Live Tables
+Technologies: Databricks, PySpark, Delta Lake,
+Unity Catalog
 
-[View Repository](https://github.com/rana0378/healthcare-data-engineering-pipeline)
+### Customer Segmentation and Lookalike Model
+
+An unsupervised machine learning project
+exploring e-commerce customer behaviour.
+
+- Exploratory data analysis
+- K-Means clustering
+- Customer feature engineering
+- Cosine similarity-based recommendations
+- Clustering performance evaluation
+
+Technologies: Python, Pandas, Scikit-learn
 
 ---
 
